@@ -1,0 +1,148 @@
+/* MenuIsland – Menù Digitale QR & Allergeni (Frontend Styles) */
+
+.menuisland-md-embed-wrap {
+    width: 100%;
+    margin: 1.5rem 0;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(15, 23, 42, 0.12);
+    background: #ffffff;
+    box-shadow: 0 12px 32px -16px rgba(15, 23, 42, 0.18);
+}
+
+.menuisland-md-iframe {
+    width: 100%;
+    border: 0;
+    display: block;
+    background: #ffffff;
+}
+
+.menuisland-md-embed-foot {
+    padding: 10px 16px;
+    background: #f8fafc;
+    border-top: 1px solid rgba(15, 23, 42, 0.08);
+    text-align: right;
+    font-size: 13px;
+}
+
+.menuisland-md-open-link {
+    color: var(--mi-accent, #9d4300);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.menuisland-md-open-link:hover {
+    text-decoration: underline;
+}
+
+.menuisland-md-card {
+    margin: 1.5rem 0;
+    border-radius: 18px;
+    border: 1px solid rgba(15, 23, 42, 0.12);
+    border-top: 5px solid var(--mi-accent, #9d4300);
+    background: #ffffff;
+    box-shadow: 0 12px 30px -16px rgba(15, 23, 42, 0.16);
+    padding: 28px 24px;
+    text-align: center;
+}
+
+.menuisland-md-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--mi-accent, #9d4300);
+    margin-bottom: 8px;
+}
+
+.menuisland-md-card-title {
+    margin: 0 0 8px;
+    font-size: 22px;
+    line-height: 1.25;
+    color: #0f172a;
+}
+
+.menuisland-md-card-sub {
+    margin: 0 auto 20px;
+    max-width: 520px;
+    font-size: 14px;
+    line-height: 1.55;
+    color: #475569;
+}
+
+.menuisland-md-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border-radius: 999px;
+    background: var(--mi-accent, #9d4300);
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 15px;
+    text-decoration: none !important;
+    transition: opacity 0.2s ease, transform 0.15s ease;
+}
+
+.menuisland-md-btn:hover {
+    opacity: 0.92;
+    transform: translateY(-1px);
+}
+
+.menuisland-md-notice {
+    padding: 14px 16px;
+    border-radius: 10px;
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    color: #9a3412;
+    font-size: 14px;
+}
+
+/* Sticky Floating Button */
+.menuisland-md-floating {
+    position: fixed;
+    bottom: 20px;
+    z-index: 9999;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 18px;
+    border-radius: 999px;
+    background: var(--mi-accent, #9d4300);
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1;
+    text-decoration: none !important;
+    box-shadow: 0 12px 28px -8px rgba(15, 23, 42, 0.45);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.menuisland-md-floating.is-right {
+    right: 20px;
+}
+
+.menuisland-md-floating.is-left {
+    left: 20px;
+}
+
+.menuisland-md-floating:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 32px -8px rgba(15, 23, 42, 0.55);
+}
+
+.menuisland-md-floating-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #ffffff;
+    opacity: 0.9;
+}
+
+@media (min-width: 769px) {
+    .menuisland-md-floating.is-mobile-only {
+        display: none !important;
+    }
+}

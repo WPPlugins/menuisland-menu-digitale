@@ -1,0 +1,38 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "menuisland/menu-digitale",
+  "version": "1.0.0",
+  "title": "MenuIsland Menù Digitale",
+  "category": "widgets",
+  "icon": "food",
+  "description": "Embed your MenuIsland digital restaurant menu (QR code, EU 1169/2011 allergens, 99+ languages) or display a customizable CTA card.",
+  "keywords": ["menu", "restaurant", "qr", "allergens", "menuisland"],
+  "textdomain": "menuisland-menu-digitale",
+  "attributes": {
+    "menuSource": {
+      "type": "string",
+      "default": ""
+    },
+    "displayMode": {
+      "type": "string",
+      "default": "embed"
+    },
+    "embedHeight": {
+      "type": "number",
+      "default": 820
+    },
+    "cardTitle": {
+      "type": "string",
+      "default": ""
+    },
+    "buttonText": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": ["wide", "full"]
+  }
+}
